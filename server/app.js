@@ -4,7 +4,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 
 import healthRoutes from "./routes/healthRoutes.js";
-import errorMiddleware from "./middleware/errorMiddleware.js";
+import errorMiddleware from "./middlewares/errorMiddleware.js";
 
 const app = express();
 
